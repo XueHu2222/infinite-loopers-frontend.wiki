@@ -2,4 +2,4 @@ We chose Git Flow as our branching model, because it gives us clear structure fo
 
 We didn’t choose GitHub Flow because, while it is simpler and good for very short-lived feature branches, it doesn’t give enough structure for our needs. Our project requires managing multiple active releases, stabilizing them before deployment, and applying hotfixes to older versions. Since GitHub Flow merges everything directly into main, it’s harder to separate ongoing development from release preparation and maintain older versions safely. 
 
-<img width="1028" height="512" alt="Branching Model" src="https://github.com/user-attachments/assets/297f2c9b-4a4e-48b2-9c99-bbb30d32550f" />
+<img width="1028" height="464" alt="Branching Model" src="https://github.com/user-attachments/assets/297f2c9b-4a4e-48b2-9c99-bbb30d32550f" />
