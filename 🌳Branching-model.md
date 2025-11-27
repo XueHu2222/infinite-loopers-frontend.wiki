@@ -1,0 +1,3 @@
+We chose GitHub Flow as our branching model, because our project evolves quickly, with many small features added overtime, so that means that our feature branches have very short lives. 
+
+We didn’t choose a Git Flow workflow because our team is small, our project isn’t that big, the features are developed quickly, we merge via pull requests and to avoid creating too many branches, our releases are tagged on main. Git Flow includes a develop branch, but that would add a lot of unnecessary complexity to our work.  
