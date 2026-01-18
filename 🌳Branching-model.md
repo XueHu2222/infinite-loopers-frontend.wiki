@@ -19,11 +19,11 @@ We didn’t choose GitHub Flow because, while it is simpler and good for very sh
 * Used for ongoing development;
 * All new features are merged into this branch after they are reviewed;
 
-### Feature branches (feature/<name>)
+### Feature branches (feature/*)
 * Used to work on new features;
 * Feature branches are created from **develop** and merged back into **develop** when finished;
 
-### Hotfix branches (hotfix/<name>)
+### Hotfix branches (hotfix/*)
 * Used to quickly fix bugs in the production;
 * Hotfix branches are created from **develop** and merged back into **develop**.
 
