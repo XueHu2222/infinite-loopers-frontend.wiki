@@ -22,6 +22,7 @@ We didn’t choose GitHub Flow because, while it is simpler and good for very sh
 ### Feature branches (feature/*)
 * Used to work on new features;
 * Feature branches are created from **_develop_** and merged back into **_develop_** when finished;
+* Examples: _**feature/work-timer**_, **_feature/premade-tasks_**
 
 ### Hotfix branches (hotfix/*)
 * Used to quickly fix bugs in the production;
