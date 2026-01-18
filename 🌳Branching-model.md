@@ -28,4 +28,4 @@ We didn’t choose GitHub Flow because, while it is simpler and good for very sh
 * Used to quickly fix bugs in the production;
 * Hotfix branches are created from **_develop_** and merged back into **_develop_**.
 
-<img width="1028" height="450" alt="Untitled (1)" src="https://github.com/user-attachments/assets/71aff6fa-f635-4a82-b05d-94076b0bd533" />
+<img width="1028" height="430" alt="Untitled (1)" src="https://github.com/user-attachments/assets/71aff6fa-f635-4a82-b05d-94076b0bd533" />
