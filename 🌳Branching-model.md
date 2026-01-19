@@ -9,6 +9,17 @@ We didn’t choose GitHub Flow because, while it is simpler and good for very sh
 * Using **_feature_** branches for new work
 * Using **_hotfix_** branches to fix production issues
 
+## Pros of our branching model
+* Clear structure - each branch has a clear purpose 
+* Stable production code - the **_main_** branch always contains production-ready code
+* Separation of concerns - the ongoing development happens in the **_develop_** branch, while **_main_** stays stable
+* Allowing developers to work independently on new functionality
+
+## Cons of our branching model
+* The model is more complex than GitHub Flow - it has more rules and branches 
+* Our model is slower for small changes - every minor update requires creating branches and pull requests
+* Long-lived branches (the _**feature**_ branches) may cause merge conflicts if they are not merged regularly into **_develop_**
+
 ## Branches:
 ### Main
 * Contains only production-ready code; 
