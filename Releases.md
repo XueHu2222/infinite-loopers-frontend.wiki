@@ -1,4 +1,4 @@
-## Release schedule
+## Schedule of Releases
 This section outlines the planned releases for the project. It shows which features are expected to be delivered at each release.
 
 | Release | Planned Date | Features / Stories Included |
