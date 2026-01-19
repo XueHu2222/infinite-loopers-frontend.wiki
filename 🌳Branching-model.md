@@ -1,6 +1,7 @@
 ## Our choice - Git Flow
 We chose Git Flow as our branching model, because it gives us clear structure for managing multiple releases, stabilizing code before deployment, and handling urgent hotfixes when needed. It provides long-lived branches like main for production and develop for ongoing work, as well as temporary branches for features and hotfixes. This allows us to develop new features while keeping releases stable. 
 
+## Differences with other branching models - why we did not choose another model
 We didn’t choose GitHub Flow because, while it is simpler and good for very short-lived feature branches, it doesn’t give enough structure for our needs. Our project requires managing multiple active releases, stabilizing them before deployment, and applying hotfixes to older versions. Since GitHub Flow merges everything directly into main, it’s harder to separate ongoing development from release preparation and maintain older versions safely. 
 
 ### Core principles of our branching model
