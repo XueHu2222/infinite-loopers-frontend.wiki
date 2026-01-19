@@ -110,25 +110,18 @@ when inactive)
 The team aims to create the achievements and progress pages, implement the character and room customization, and add a calendar view.
 ## System Requirements
 * The system shall display a home page containing the user’s virtual home.
-* The system shall display a dedicated achievements page where users can view their
-* accomplishments.
+* The system shall display a dedicated achievements page where users can view their accomplishments.
 * The system shall allow users to use a focus timer (Pomodoro) to track their working time.
-* The system shall display a countdown animation on the timer page to allow users to visually
-* track time.
-* The system shall continue running the timer even when the user switches tabs, ensuring the
-* session is not interrupted.
+* The system shall display a countdown animation on the timer page to allow users to visually track time.
+* The system shall continue running the timer even when the user switches tabs, ensuring the session is not interrupted.
 * The system shall allow the user pause and resume the timer.
-* The system shall allow users to enable or disable the alarm that plays when the timer ends,
-* providing control over sound alerts.
+* The system shall allow users to enable or disable the alarm that plays when the timer ends, providing control over sound alerts.
 * The system shall track a streak of user activity and display the current streak value.
 * The system shall provide a shop where users can purchase items using coins.
 * The system shall display item categories in the shop to help users easily find desired items.
-* The system shall allow the users to customize their virtual room using the items purchased
-* from the shop.
-* The system shall allow users to customize their avatar using the items purchased from the
-* shop.
-* The system shall allow the user to divide quests into multiple steps and show the progress of
-* the whole quest.
+* The system shall allow the users to customize their virtual room using the items purchased from the shop.
+* The system shall allow users to customize their avatar using the items purchased from the shop.
+* The system shall allow the user to divide quests into multiple steps and show the progress of the whole quest.
 * The system shall allow the user to edit or delete existing quests.
 * The system shall provide a set of pre-defined sample quests that users can select from.
 * The system shall display the daily or weekly report based on the status of quests.
