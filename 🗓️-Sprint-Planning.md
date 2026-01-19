@@ -71,4 +71,148 @@ microservices so that each service
 can be developed, deployed, and
 maintained independently.
 
+### Demo – 01.12.2025
+#### START
+- Start thinking how to incorporate it into daily routines
+- Connecting tasks to external calendars (Google Calendar)
+- Putting predefined tasks to save time (some that are repeating, weekly,
+daily, monthly)
+- Developing a feature where the app proposes a day to do the task (first
+available day for example)
+- Putting a timeline view of the tasks, based on day, week, month or effort
+- Developing a pop up if you make a new top streak
+- Helping people more, do not have the user choose date himself, just the
+predefined time slots with free time / time for task of each priority
+- Developing an option it for adding someone’ s agenda directly to the app
+- Thinking of ways of easier task addition
+- Implementing some WOW factor, since for now the app looks like every
+other TO DO app
+- Implementing a subtasks feature
+- Getting logical diagnostics from the app itself - we are adding this on to
+the profile page - get notified when spending too much time on some
+group/ category of task
+- Collecting new images (or talk to the artist of existing ones)
+- Making changes for the filter, so it is way more native on mobile
+- Implementing better UX messages
+- Basing the whole app on mobile if we need to choose due to lack of time
+- Adding streaks system for a bigger reward (Duolingo style, notify the user
+when inactive)
+#### KEEP 
+- Building with mobile/phone usage in mind
+- The good-looking visual design
+#### STOP
+- Using CRUD that much
 
+## Sprint 2 (01.12.2025 - 14.12.2025)
+### Goal - _The team aims to create the achievements and progress pages, implement the character and room_
+_customization, and add a calendar view._
+## System Requirements
+* The system shall display a home page containing the user’s virtual home.
+* The system shall display a dedicated achievements page where users can view their
+* accomplishments.
+* The system shall allow users to use a focus timer (Pomodoro) to track their working time.
+* The system shall display a countdown animation on the timer page to allow users to visually
+* track time.
+* The system shall continue running the timer even when the user switches tabs, ensuring the
+* session is not interrupted.
+* The system shall allow the user pause and resume the timer.
+* The system shall allow users to enable or disable the alarm that plays when the timer ends,
+* providing control over sound alerts.
+* The system shall track a streak of user activity and display the current streak value.
+* The system shall provide a shop where users can purchase items using coins.
+* The system shall display item categories in the shop to help users easily find desired items.
+* The system shall allow the users to customize their virtual room using the items purchased
+* from the shop.
+* The system shall allow users to customize their avatar using the items purchased from the
+* shop.
+* The system shall allow the user to divide quests into multiple steps and show the progress of
+* the whole quest.
+* The system shall allow the user to edit or delete existing quests.
+* The system shall provide a set of pre-defined sample quests that users can select from.
+* The system shall display the daily or weekly report based on the status of quests.
+* The system shall allow filtering quests by category and priority.
+* The system shall provide a calendar view that displays all quests.
+* The system shall allow the user to mark quests as completed in the Quest Log section.
+* The system shall allow achievements which are unlocked when certain conditions are met.
+
+## User stories 
+* As a student, I want a home page
+with my virtual home so that I have
+a central place to start interacting
+with the app.
+* As a student, I want a dedicated
+achievements page so that I can
+view my accomplishments and feel
+motivated.
+* As a student, I want to be able to
+mark quests as completed in the
+Quest Log section.
+* As a student, I want a progress page
+with multiple graphs about my
+quests, so that I can view my
+statistics and see how well I am
+doing.
+* As a student, I want a calendar view
+that shows all my quests, so that I
+can easily see upcoming quests
+and choose appropriate deadlines
+for my new quests.
+* As a student, I want my streak to be
+displayed so that I can feel
+rewarded for consistent
+engagement.
+* As a student, I want to be able to
+choose a quest to focus on, so that I
+can start my timer.
+* As a student, I want to use a focus
+timer so that I can concentrate on
+quests without distractions.
+* As a student, I want to see a
+countdown animation on the timer
+page, so that I can visually track the
+remaining time.
+* As a student, I want to pause and
+resume the timer, so that I can
+handle interruptions without losing
+progress.
+* As a student, I want to divide quests
+into multiple steps, so that I can
+manage complex quests more
+easily.
+* As a team member, I want to
+refactor the filter function in the
+Quest Log page.
+* As a student, I want to edit or delete
+existing quests, so that I can keep
+my quest log accurate and up to
+date.
+* As a new user, I want the system to
+automatically create sample
+quests, so that I can quickly learn
+how the interface works.
+* As a student, I want to access a
+shop where I can purchase
+character skins using coins, so that
+I can customize my character.
+* As a student, I want to customize
+my virtual room using items I’ve
+purchased, so that my virtual space
+reflects my style.
+* As a student, I want to customize
+my avatar using the characters I’ve
+purchased, so that my avatar
+reflects my style.
+* As a team member, I want to have a
+finished Sprint 2 report, so that it
+can be sent.
+
+### Demo – 15.12.2025
+#### START
+- Making the layout consistent and responsive
+- Adding a guide on how to use the application
+- Adding modals instead of alerts
+#### KEEP 
+- Showing non-functional yet features
+- Presenting without a scenario in mind
+#### STOP
+- Building with mobile/phone usage in mind
