@@ -259,3 +259,12 @@ certain pages to ensure consistency (achievements, wardrobe and shop pages).
 * As a student, I want to be able to see my completion rate, average quests per day, and weekly insights.
 * As a student, I want to enable or disable the alarm that plays when the timer ends, so that I can control sound alerts.
 * As a student, I want to be rewarded with coins and XP after completing a task and increase my level, so that I feel motivated to continue.
+
+# Schedule of Releases
+## Schedule of Releases
+
+| Release | Planned Date | Features / Stories Included |
+|---------|--------------|-----------------------------|
+| Version 0.1 Release | 28.11.2025 | Login system, task creation, task filtering, landing page, user registration, sign-in/sign-out functionality, basic Quest Log features. |
+| Version 0.2 Release | 14.12.2025 | Achievements page, progress page with graphs, character and room customization, calendar view. |
+| Version 1.0 / Final Release | 12.01.2026 | Full integration of all core features: streak system, rewards implemented (coins & XP), completed quest tracking, in-app guider, responsive design, shop page updates, achievements & progress pages finalized, fully functional work and break timers. |
