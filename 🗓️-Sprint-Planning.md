@@ -261,6 +261,7 @@ certain pages to ensure consistency (achievements, wardrobe and shop pages).
 * As a student, I want to be rewarded with coins and XP after completing a task and increase my level, so that I feel motivated to continue.
 
 # Schedule of Releases
+This section outlines the planned releases for the project. It shows which features are expected to be delivered at each release.
 
 | Release | Planned Date | Features / Stories Included |
 |---------|--------------|-----------------------------|
